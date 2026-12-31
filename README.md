@@ -11,6 +11,7 @@ FarmShack's source code is not in this repository.
 | Report something broken | [New bug report](https://github.com/sphack/farmshack-tracker/issues/new?template=bug_report.yml) |
 | Suggest a feature or improvement | [New feature request](https://github.com/sphack/farmshack-tracker/issues/new?template=feature_request.yml) |
 | Ask a question or give general feedback | [Discussions](https://github.com/sphack/farmshack-tracker/discussions) |
+| See what's planned and in progress | [Roadmap](https://github.com/users/sphack/projects/1) |
 | See what changed | [Releases](https://github.com/sphack/farmshack-tracker/releases) |
 | Report a security problem privately | [Private security report](https://github.com/sphack/farmshack-tracker/security/advisories/new) |
 

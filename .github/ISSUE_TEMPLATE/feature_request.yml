@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest something new or an improvement.
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Leave out customer details and anything else private.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of FarmShack?
+      options:
+        - Web app
+        - iPhone app
+        - Local agent or printer connection
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the problem or task, and what makes it hard today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Your idea, if you have one.
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle it now?

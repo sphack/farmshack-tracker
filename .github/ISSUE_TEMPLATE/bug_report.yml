@@ -1,0 +1,58 @@
+name: Bug report
+description: Something in FarmShack is broken or behaves unexpectedly.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Remove passwords, API keys, printer access codes, IP addresses, serial numbers and customer details from text, screenshots and logs.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Web app
+        - iPhone app
+        - Local agent or printer connection
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected to happen instead, and any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to…
+        2. Click…
+        3. See…
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and device
+      description: Whatever you know, such as the app version, browser, or iPhone model and iOS version.
+  - type: input
+    id: printer
+    attributes:
+      label: Printer
+      description: If a printer is involved, its model and how it connects (PrusaLink, OctoPrint or other).
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Drag files here. Check them for private details first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed private details from this report.
+          required: true

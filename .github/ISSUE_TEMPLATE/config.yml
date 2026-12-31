@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or general feedback
+    url: https://github.com/sphack/farmshack-tracker/discussions
+    about: Ask a question or share an idea that isn't a specific request yet.
+  - name: Security problem
+    url: https://github.com/sphack/farmshack-tracker/security/advisories/new
+    about: Report it privately. Please don't open a public issue.
